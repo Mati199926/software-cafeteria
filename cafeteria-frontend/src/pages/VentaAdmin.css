@@ -1,0 +1,156 @@
+.venta-container {
+  padding: 40px;
+  background: linear-gradient(135deg, #990000, #ff1a1a);
+  min-height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.venta-title {
+  text-align: center;
+  color: white;
+  margin-bottom: 30px;
+}
+
+.venta-layout {
+  display: flex;
+  gap: 30px;
+}
+
+/* IZQUIERDA */
+.venta-productos {
+  flex: 2;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+
+.categorias {
+  margin-bottom: 20px;
+}
+
+.categoria-btn {
+  margin: 5px;
+  padding: 8px 15px;
+  border-radius: 8px;
+  border: 2px solid #b30000;
+  background: white;
+  color: #b30000;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.categoria-btn:hover,
+.categoria-btn.activa {
+  background: #b30000;
+  color: white;
+}
+
+.productos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 15px;
+}
+
+.producto-card {
+  border: 1px solid #eee;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.producto-card:hover {
+  box-shadow: 0 10px 25px rgba(179,0,0,0.2);
+}
+
+.producto-card button {
+  margin-top: 10px;
+  background: #b30000;
+  color: white;
+  border: none;
+  padding: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* DERECHA */
+.venta-carrito {
+  flex: 1;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+
+.carrito-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.carrito-item button {
+  background: red;
+  color: white;
+  border: none;
+  padding: 5px 8px;
+  margin-left: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.pagar-btn {
+  width: 100%;
+  margin-top: 15px;
+  padding: 12px;
+  background: linear-gradient(135deg, #b30000, #ff1a1a);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* MODAL */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  width: 300px;
+  text-align: center;
+}
+
+.modal select {
+  width: 100%;
+  padding: 8px;
+  margin: 15px 0;
+}
+
+.modal-buttons button {
+  margin: 5px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.modal-buttons button:first-child {
+  background: #b30000;
+  color: white;
+}
+
+.modal-buttons button:last-child {
+  background: #ccc;
+}
